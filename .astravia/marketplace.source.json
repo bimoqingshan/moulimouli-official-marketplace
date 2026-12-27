@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
-  "name": "astravia-official-marketplace",
-  "displayName": "Astravia Official Marketplace",
-  "repository": "https://github.com/maomaochong-ai/astravia-official-marketplace",
+  "name": "moulimouli-official-marketplace",
+  "displayName": "MouliMouli Official Marketplace",
+  "repository": "https://github.com/bimoqingshan/moulimouli-official-marketplace",
   "minAppVersion": "0.5.59",
   "abilities": [
     {
